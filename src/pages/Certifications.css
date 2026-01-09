@@ -1,0 +1,504 @@
+/* Certifications Page Styles */
+.certifications-page {
+  min-height: 100vh;
+  background-color: var(--background-light);
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+/* Hero */
+.cert-hero {
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .cert-hero {
+    padding: 2.5rem 1.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .cert-hero {
+    padding: 3rem 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cert-hero {
+    padding: 3rem 3rem;
+  }
+}
+
+.cert-hero-content {
+  max-width: 700px;
+}
+
+.cert-hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: white;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.cert-hero-content p {
+  font-size: 1.125rem;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+/* Stats Banner */
+.cert-stats-banner {
+  background-color: white;
+  padding: 2rem 1rem;
+  border-bottom: 1px solid #dbe0e6;
+}
+
+@media (min-width: 640px) {
+  .cert-stats-banner {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .cert-stats-banner {
+    padding: 3rem 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cert-stats-banner {
+    padding: 3rem 3rem;
+  }
+}
+
+.cert-stats-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.cert-stat {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: var(--background-light);
+  border-radius: 0.5rem;
+}
+
+.cert-stat .material-symbols-outlined {
+  font-size: 48px;
+  color: var(--primary-color);
+}
+
+.cert-stat-value {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.25rem;
+}
+
+.cert-stat-label {
+  font-size: 0.875rem;
+  color: #617589;
+  font-weight: 500;
+}
+
+/* Certifications Grid */
+.certifications-grid-section {
+  padding: 3rem 1rem;
+  background-color: white;
+}
+
+.certifications-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.certifications-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.certifications-subtitle {
+  text-align: center;
+  color: #617589;
+  margin-bottom: 3rem;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.certification-card {
+  padding: 2rem;
+  background-color: white;
+  border: 1px solid #dbe0e6;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  transition: all 0.2s;
+}
+
+.certification-card:hover {
+  box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+  transform: translateY(-4px);
+}
+
+.cert-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.cert-icon.iso {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.cert-icon.uci {
+  background-color: #fef3c7;
+  color: #f59e0b;
+}
+
+.cert-icon.tuv {
+  background-color: #d1fae5;
+  color: #10b981;
+}
+
+.cert-icon .material-symbols-outlined {
+  font-size: 40px;
+}
+
+.certification-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.cert-org {
+  color: var(--primary-color);
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.cert-description {
+  color: #617589;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.cert-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.cert-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.cert-detail-item .material-symbols-outlined {
+  font-size: 18px;
+}
+
+/* QA Process */
+.qa-process-section {
+  padding: 3rem 1rem;
+  background-color: var(--background-light);
+}
+
+.qa-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.qa-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.qa-subtitle {
+  text-align: center;
+  color: #617589;
+  margin-bottom: 3rem;
+}
+
+.qa-steps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.qa-step {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+  background-color: white;
+  border: 1px solid #dbe0e6;
+  border-radius: 0.75rem;
+  text-align: center;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.qa-step-number {
+  position: absolute;
+  top: -1rem;
+  left: 1.5rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  color: white;
+  font-weight: 700;
+  font-size: 1.125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(19, 127, 236, 0.3);
+}
+
+.qa-step-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 1rem auto;
+  border-radius: 50%;
+  background-color: rgba(19, 127, 236, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+}
+
+.qa-step-icon .material-symbols-outlined {
+  font-size: 36px;
+}
+
+.qa-step h4 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.qa-step p {
+  color: #617589;
+  font-size: 0.875rem;
+}
+
+.qa-connector {
+  width: 2px;
+  height: 40px;
+  background-color: #dbe0e6;
+  margin: 0 auto;
+}
+
+/* Downloads Section */
+.downloads-section {
+  padding: 3rem 1rem;
+  background-color: white;
+}
+
+.downloads-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.downloads-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.downloads-subtitle {
+  text-align: center;
+  color: #617589;
+  margin-bottom: 3rem;
+}
+
+.downloads-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.download-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: white;
+  border: 1px solid #dbe0e6;
+  border-radius: 0.75rem;
+  transition: all 0.2s;
+}
+
+.download-card:hover {
+  border-color: rgba(19, 127, 236, 0.5);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.download-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 0.5rem;
+  background-color: #fee2e2;
+  color: #dc2626;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.download-icon .material-symbols-outlined {
+  font-size: 28px;
+}
+
+.download-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.download-info h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.25rem;
+}
+
+.download-info p {
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.download-arrow {
+  color: #94a3b8;
+  transition: color 0.2s;
+}
+
+.download-card:hover .download-arrow {
+  color: var(--primary-color);
+}
+
+/* CTA */
+.cert-cta {
+  background-color: var(--text-dark);
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.cert-cta-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.cert-cta-content h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.cert-cta-content p {
+  font-size: 1.125rem;
+  color: #cbd5e1;
+  margin-bottom: 2rem;
+}
+
+.cert-cta-btn {
+  padding: 0.75rem 2rem;
+  background-color: var(--primary-color);
+  color: white;
+  font-weight: 700;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+  box-shadow: 0 4px 6px rgba(19, 127, 236, 0.3);
+}
+
+.cert-cta-btn:hover {
+  background-color: #1170d8;
+}
+
+/* Responsive */
+@media (min-width: 640px) {
+  .cert-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .downloads-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .certifications-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .qa-steps {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  
+  .qa-step {
+    flex: 1;
+  }
+  
+  .qa-connector {
+    width: 60px;
+    height: 2px;
+    margin-top: 80px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cert-hero-content h1 {
+    font-size: 3.5rem;
+  }
+  
+  .cert-stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .certifications-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .downloads-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
